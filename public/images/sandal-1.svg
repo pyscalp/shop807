@@ -1,0 +1,7 @@
+<svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#FFF8DC"/>
+  <rect x="50" y="50" width="300" height="200" rx="15" fill="#D2B48C"/>
+  <path d="M150 100C150 100 170 120 200 120C230 120 250 100 250 100L220 150L180 150L150 100Z" fill="#B8860B"/>
+  <circle cx="200" cy="180" r="40" fill="#8B4513"/>
+  <text x="200" y="270" font-family="sans" font-size="24" fill="#333333" text-anchor="middle">Sandal Klasik</text>
+</svg>
